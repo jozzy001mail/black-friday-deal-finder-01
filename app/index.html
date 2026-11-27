@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026, checked live</title>
+<meta name="description" content="Black Friday and Cyber Monday deals checked on 27 Nov 2026: real prices, usual prices, and an honest verdict on whether each one is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Black Friday · 27 Nov 2026 · Cyber Monday 30 Nov</p>
+    <h1>Deal<span class="amber">Hound</span> — Black Friday, checked live</h1>
+    <p class="lede">Every deal below was found and price-checked by hand on the morning of Black Friday itself. Each card shows the sale price, the usual price, the saving, when it was checked, where the price was read — and an honest verdict on whether it is really a deal.</p>
+    <p class="checked-line" id="checked-at">All prices checked Fri 27 Nov 2026, 07:00 UTC.</p>
+  </header>
+
+  <main id="list-view">
+    <section class="stats" id="stats" aria-label="Deal summary"></section>
+
+    <section class="controls" aria-label="Search and filter deals">
+      <div class="field field-grow">
+        <label for="search">Search</label>
+        <input type="search" id="search" placeholder="Search products, stores, categories…" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category"></select>
+      </div>
+      <div class="field">
+        <label for="store">Store</label>
+        <select id="store"></select>
+      </div>
+      <div class="field">
+        <label for="discount">Min. discount</label>
+        <select id="discount">
+          <option value="0" selected>Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="verdict">Verdict</label>
+        <select id="verdict"></select>
+      </div>
+      <div class="field">
+        <label for="sort">Sort by</label>
+        <select id="sort"></select>
+      </div>
+      <button class="clear" id="clear-filters" type="button">Clear filters</button>
+    </section>
+    <p class="result-count" id="result-count">Showing all deals</p>
+
+    <section class="grid" id="grid" aria-label="Deals"></section>
+    <p class="empty" id="empty" hidden>No deals match those filters. Try clearing a filter or searching for something else — “AirPods”, “TV”, “Amazon”.</p>
+
+    <section class="method">
+      <h2>How we check a deal</h2>
+      <p>Black Friday is full of inflated “was” prices. So every deal here carries a verdict:</p>
+      <ul>
+        <li><strong>New low</strong> — the lowest price reported for this product this year.</li>
+        <li><strong>Strong deal</strong> — a deep cut, about 30% or more, or $100+, on a product worth buying.</li>
+        <li><strong>Good deal</strong> — a solid saving. Buy it if you already wanted it.</li>
+        <li><strong>Routine cut</strong> — a small cut. Only worth it if you were buying it anyway.</li>
+      </ul>
+      <p>Each card names the store, links to the product there, and links the deals source the price was read in. Prices were checked on Fri 27 Nov 2026 and move fast during Black Friday — always confirm the price on the store page before you buy.</p>
+    </section>
+  </main>
+
+  <main id="detail-view" hidden></main>
+
+  <footer>
+    <p>DealHound is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart or any brand listed. Prices in US dollars, checked 27 Nov 2026.</p>
+  </footer>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
